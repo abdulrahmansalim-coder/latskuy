@@ -1,0 +1,20 @@
+syarat project:
+
+db.createCollection("nama_collection")= buat database
+show collections= buat nampilin database
+show dbs= nanti muncul database" yg ingin dipilih
+use db_nama db yg dipilih
+db.namadb.insertOne({carName: "mazda, colour: "green"})= masukin 1 data
+db.namadb.insertMany([{carName: "ferari", color:"blue"},{carName:"lamborgini, color: "pink"}])= bisa masukin banyak data
+db.cars.find()=untk melihat data
+db.cars.find({carName: "mazda"})=utk melihat data secara spesifik
+db.cars.updateOne({_id:},{$set:{carName:"ubah nama"}})= utk mengubah data secara spesifik
+db.cars.deleteOne({_id:})= untuk menghapus data
+db.cars.drop()= untuk mengahpus tabel
+db.cars.aggregate([ {$sort: {price:-1}} ])= mengurutkan dari harga tinggi ke rendah
+db.cars.aggregate([ {$sort: {price:1}} ])= mengurutkan dari harga rendah ketinggi
+db.cars.aggregate([{$limit: 2}])= untuk melimit data 
+
+
+
+

@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36" version="27.0.6">
+  <diagram name="Page-1" id="GJmol1OG40bxm2zBq_EQ">
+    <mxGraphModel dx="1183" dy="746" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wAj9qagmb2lz_VuEnfJI-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;endArrow=none;startFill=0;" edge="1" parent="1" source="wAj9qagmb2lz_VuEnfJI-5" target="wAj9qagmb2lz_VuEnfJI-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wAj9qagmb2lz_VuEnfJI-5" value="costumers" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="610" y="685" width="200" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="wAj9qagmb2lz_VuEnfJI-7" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; + idCustomer: String&lt;/div&gt;&lt;div&gt;&amp;nbsp; + name: String&lt;/div&gt;&lt;div&gt;&amp;nbsp; + phone: String&lt;/div&gt;&lt;div&gt;&amp;nbsp; + address: String&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; + daftarCucian()&lt;/div&gt;&lt;div&gt;&amp;nbsp; + updateDataCustomer()&lt;/div&gt;&lt;div&gt;&amp;nbsp; + lihatRiwayatTransaksi()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="wAj9qagmb2lz_VuEnfJI-5">
+          <mxGeometry x="20" y="20" width="160" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="wAj9qagmb2lz_VuEnfJI-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;startFill=0;" edge="1" parent="1" source="wAj9qagmb2lz_VuEnfJI-8" target="wAj9qagmb2lz_VuEnfJI-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wAj9qagmb2lz_VuEnfJI-8" value="services" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="610" y="230" width="200" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="wAj9qagmb2lz_VuEnfJI-9" value="&lt;div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; + idService: String&lt;/div&gt;&lt;div&gt;&amp;nbsp; + name: String&lt;/div&gt;&lt;div&gt;&amp;nbsp; + pricePerKg: Double&lt;/div&gt;&lt;div&gt;&amp;nbsp; + durationHours: Int&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; + hitungHarga(weightKg)&lt;/div&gt;&lt;div&gt;&amp;nbsp; + tampilkanLayanan()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="wAj9qagmb2lz_VuEnfJI-8">
+          <mxGeometry x="20" y="25" width="160" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="wAj9qagmb2lz_VuEnfJI-10" value="laundry_transactions" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="323" y="415" width="205" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="wAj9qagmb2lz_VuEnfJI-11" value="&lt;div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; + idTransaksi: String&lt;/div&gt;&lt;div&gt;&amp;nbsp; + customerId: String&lt;/div&gt;&lt;div&gt;&amp;nbsp; + serviceId: String&lt;/div&gt;&lt;div&gt;&amp;nbsp; + staffId: String&lt;/div&gt;&lt;div&gt;&amp;nbsp; + weightKg: Double&lt;/div&gt;&lt;div&gt;&amp;nbsp; + pricePerKg: Double&lt;/div&gt;&lt;div&gt;&amp;nbsp; + totalPrice: Double&lt;/div&gt;&lt;div&gt;&amp;nbsp; + status: String&lt;/div&gt;&lt;div&gt;&amp;nbsp; + dateIn: Date&lt;/div&gt;&lt;div&gt;&amp;nbsp; + dateOut: Date&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; + updateStatus()&lt;/div&gt;&lt;div&gt;&amp;nbsp; + hitungTotalHarga()&lt;/div&gt;&lt;div&gt;&amp;nbsp; + cetakStruk()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="wAj9qagmb2lz_VuEnfJI-10">
+          <mxGeometry x="32.5" y="30" width="140" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="wAj9qagmb2lz_VuEnfJI-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;startFill=0;" edge="1" parent="1" source="wAj9qagmb2lz_VuEnfJI-12" target="wAj9qagmb2lz_VuEnfJI-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wAj9qagmb2lz_VuEnfJI-12" value="staff" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="230" width="200" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="wAj9qagmb2lz_VuEnfJI-13" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; + idStaff: String&lt;/div&gt;&lt;div&gt;&amp;nbsp; + name: String&lt;/div&gt;&lt;div&gt;&amp;nbsp; + role: String&lt;/div&gt;&lt;div&gt;&amp;nbsp; + phone: String&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; + terimaCucian()&lt;/div&gt;&lt;div&gt;&amp;nbsp; + prosesCucian()&lt;/div&gt;&lt;div&gt;&amp;nbsp; + antarPesanan()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="wAj9qagmb2lz_VuEnfJI-12">
+          <mxGeometry x="40" y="20" width="120" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="wAj9qagmb2lz_VuEnfJI-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;endArrow=none;startFill=0;" edge="1" parent="1" source="wAj9qagmb2lz_VuEnfJI-16" target="wAj9qagmb2lz_VuEnfJI-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wAj9qagmb2lz_VuEnfJI-16" value="payment" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="660" width="212.5" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="wAj9qagmb2lz_VuEnfJI-17" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; + idPayment: String&lt;/div&gt;&lt;div&gt;&amp;nbsp; + transactionId: String&lt;/div&gt;&lt;div&gt;&amp;nbsp; + method: String&lt;/div&gt;&lt;div&gt;&amp;nbsp; + amount: Double&lt;/div&gt;&lt;div&gt;&amp;nbsp; + paymentDate: Date&lt;/div&gt;&lt;div&gt;&amp;nbsp; + status: String&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; + cekStatusPembayaran()&lt;/div&gt;&lt;div&gt;&amp;nbsp; + batalkanPembayaran()&lt;/div&gt;&lt;div&gt;&amp;nbsp; + refundPembayaran()&lt;/div&gt;&lt;div&gt;&amp;nbsp; + buatLaporanPembayaran()&lt;/div&gt;&lt;div&gt;&amp;nbsp; + konfirmasiPembayaran()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="wAj9qagmb2lz_VuEnfJI-16">
+          <mxGeometry x="16.25" y="20" width="180" height="220" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
